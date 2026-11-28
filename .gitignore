@@ -1,1 +1,6 @@
-server/db_data/)
+node_modules/
+.env
+.env.*
+dist/
+build/
+server/db_data/
